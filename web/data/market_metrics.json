@@ -1,16 +1,16 @@
 {
   "BTC": {
     "funding_hr_pct": 0.00125,
-    "open_interest": 48104.7533399999,
-    "cvd_total": 3730.63787,
-    "cvd_12bars": -5174.612800000001,
+    "open_interest": 47790.75116,
+    "cvd_total": 4866.014890000001,
+    "cvd_12bars": 3242.51325,
     "long_short_ratio": null
   },
   "ETH": {
-    "funding_hr_pct": -0.0007583500000000001,
-    "open_interest": 671282.9094000001,
-    "cvd_total": -6069.7391000000025,
-    "cvd_12bars": -52666.61190000001,
+    "funding_hr_pct": 0.00103296,
+    "open_interest": 670187.1392,
+    "cvd_total": -10380.215299999998,
+    "cvd_12bars": 11701.848799999998,
     "long_short_ratio": null
   }
 }
